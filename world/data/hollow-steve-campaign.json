@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "kills": 3,
+  "cycle": 1,
+  "lastDefeated": "a31b5084-46a7-4db1-93d7-c8df2243bc6f",
+  "rewards": {
+    "6ad7108e-be32-47fe-8b01-f92bcb1ed11a:8e6a8391-59f7-381b-960c-6ce55c483e1a:0": {
+      "token": "6ad7108e-be32-47fe-8b01-f92bcb1ed11a",
+      "player": "8e6a8391-59f7-381b-960c-6ce55c483e1a",
+      "round": 1,
+      "legacy": 0,
+      "parts": 7,
+      "celebrated": false
+    },
+    "6ad7108e-be32-47fe-8b01-f92bcb1ed11a:3f9e8479-aed0-332a-a738-c79a0d500b8b:0": {
+      "token": "6ad7108e-be32-47fe-8b01-f92bcb1ed11a",
+      "player": "3f9e8479-aed0-332a-a738-c79a0d500b8b",
+      "round": 1,
+      "legacy": 0,
+      "parts": 7,
+      "celebrated": false
+    },
+    "a31b5084-46a7-4db1-93d7-c8df2243bc6f:8e6a8391-59f7-381b-960c-6ce55c483e1a:0": {
+      "token": "a31b5084-46a7-4db1-93d7-c8df2243bc6f",
+      "player": "8e6a8391-59f7-381b-960c-6ce55c483e1a",
+      "round": 3,
+      "legacy": 0,
+      "parts": 7,
+      "celebrated": false
+    },
+    "a31b5084-46a7-4db1-93d7-c8df2243bc6f:3f9e8479-aed0-332a-a738-c79a0d500b8b:0": {
+      "token": "a31b5084-46a7-4db1-93d7-c8df2243bc6f",
+      "player": "3f9e8479-aed0-332a-a738-c79a0d500b8b",
+      "round": 3,
+      "legacy": 0,
+      "parts": 7,
+      "celebrated": false
+    },
+    "df76013d-f357-4336-91d0-5028739de7af:8e6a8391-59f7-381b-960c-6ce55c483e1a:0": {
+      "token": "df76013d-f357-4336-91d0-5028739de7af",
+      "player": "8e6a8391-59f7-381b-960c-6ce55c483e1a",
+      "round": 2,
+      "legacy": 0,
+      "parts": 15,
+      "celebrated": false
+    },
+    "df76013d-f357-4336-91d0-5028739de7af:3f9e8479-aed0-332a-a738-c79a0d500b8b:0": {
+      "token": "df76013d-f357-4336-91d0-5028739de7af",
+      "player": "3f9e8479-aed0-332a-a738-c79a0d500b8b",
+      "round": 2,
+      "legacy": 0,
+      "parts": 15,
+      "celebrated": false
+    }
+  }
+}
