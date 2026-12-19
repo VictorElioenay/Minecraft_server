@@ -1,6 +1,6 @@
-[13:03:32] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-[13:03:32] [main/INFO]: Mappings not present!
-[13:03:32] [main/INFO]: Loading 72 mods:
+[11:14:15] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+[11:14:15] [main/INFO]: Mappings not present!
+[11:14:15] [main/INFO]: Loading 72 mods:
 	- armor_model_api 1.1.2+26.2
 	- arsenal 1.5.1+26.2
 	- balm 26.2.0.9
@@ -75,64 +75,59 @@
 	        |-- yumi_commons_core 2.0.0
 	        \-- yumi_commons_event 2.0.0
 	- waystones 26.2.0.14
-[13:03:32] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/victo/Documents/minecraft_servers/servers/d29aa30c-5b00-4579-9452-5e5e03d63552/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[13:03:32] [main/WARN]: Reference map 'kuma_api.refmap.json' for kuma_api.mixins.json could not be read. If this is a development environment you can ignore this message
-[13:03:32] [main/WARN]: Reference map 'kuma_api.refmap.json' for kuma_api.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[13:03:33] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[13:03:38] [main/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.platform.permissions.internal.CommonBalmPermissions@179d02ee
-[13:03:38] [main/INFO]: Customized Bundles!
-[13:03:38] [main/INFO]: Ratio nos bestiis discernit
-[13:03:38] [main/INFO]: Registering ShippyShips entities...
-[13:03:38] [main/INFO]: Registry dei legni moddati registrata: shippy-ships:wood_registry
-[13:03:38] [main/INFO]: Registering Block Entities for shippy-ships
-[13:03:38] [main/INFO]: ShippyShips loading...
-[13:03:39] [main/INFO]: Initializing mods (entrypoint yumi:init)...
-[13:03:39] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[13:03:40] [main/INFO]: Loaded 1818 recipes
-[13:03:40] [main/INFO]: Loaded 1887 advancements
-[13:03:41] [main/INFO]: Applied 64 biome modifications to 63 of 66 new biomes in 6.171 ms
-[13:03:41] [Server thread/INFO]: [STDOUT]: Encoded SpellRegistry size (with package overhead): ??? bytes (in 2 string chunks with the size of 10000)
-[13:03:41] [Server thread/INFO]: Starting minecraft server version 26.2
-[13:03:41] [Server thread/INFO]: Loading properties
-[13:03:41] [Server thread/INFO]: Default game type: SURVIVAL
-[13:03:41] [Server thread/INFO]: Generating keypair
-[13:03:41] [Server thread/INFO]: Starting Minecraft server on *:25565
-[13:03:41] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[13:03:41] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[13:03:41] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[13:03:41] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[13:03:41] [Server thread/INFO]: Preparing level "world"
-[13:03:41] [Server thread/INFO]: Loading 0 persistent chunks...
-[13:03:41] [Server thread/INFO]: Time elapsed: 12 ms
-[13:03:41] [Server thread/INFO]: Done (0.268s)! For help, type "help"
-[13:03:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[13:03:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[13:03:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[13:03:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[13:03:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[13:03:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[13:03:41] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[13:03:41] [Server thread/INFO]: [Shippy] No modded wood found in the data registry shippy-ships:wood_registry (Check the Json path in : data/namespace/shippy-ships/wood_registry/)
-[13:04:29] [Server thread/INFO]: ViSN[/10.43.247.212:55596] logged in with entity id 89 at (-25.98040829712545, 67.0, 1455.260849319778)
-[13:04:29] [Server thread/INFO]: ViSN joined the game
-[13:06:54] [Server thread/INFO]: Debora[/10.43.247.26:56009] logged in with entity id 709 at (-2165.0702660369584, 61.0, 3023.9941839863964)
-[13:06:54] [Server thread/INFO]: Debora joined the game
-[13:07:38] [Server thread/INFO]: [Not Secure] <ViSN> Pra q dormir?
-[13:08:42] [Server thread/INFO]: [Not Secure] <ViSN> Liga o DISCORD
-[13:28:04] [Server thread/INFO]: Villager Villager['Farmer'/7263, l='ServerLevel[world]', x=64.70, y=97.27, z=2005.36] died, message: 'Farmer was slain by Zombie'
-[14:40:37] [Server thread/INFO]: Debora has made the advancement [Shear Brilliance]
-[14:47:55] [Server thread/INFO]: Debora lost connection: Disconnected
-[14:47:55] [Server thread/INFO]: Debora left the game
-[15:17:47] [Server thread/INFO]: ViSN lost connection: Disconnected
-[15:17:47] [Server thread/INFO]: ViSN left the game
-[15:17:53] [Server thread/INFO]: Stopping the server
-[15:17:53] [Server thread/INFO]: Stopping server
-[15:17:53] [Server thread/INFO]: Saving players
-[15:17:53] [Server thread/INFO]: Saving worlds
-[15:17:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[15:17:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[15:17:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[15:17:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[15:17:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[15:17:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[15:17:53] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:14:15] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/victo/Documents/minecraft_servers/servers/c10c3421-15ee-41d0-88d2-d89830bc48f4/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[11:14:16] [main/WARN]: Reference map 'kuma_api.refmap.json' for kuma_api.mixins.json could not be read. If this is a development environment you can ignore this message
+[11:14:16] [main/WARN]: Reference map 'kuma_api.refmap.json' for kuma_api.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[11:14:16] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[11:14:27] [main/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.platform.permissions.internal.CommonBalmPermissions@b81fc30
+[11:14:27] [main/INFO]: Customized Bundles!
+[11:14:27] [main/INFO]: Ratio nos bestiis discernit
+[11:14:27] [main/INFO]: Registering ShippyShips entities...
+[11:14:27] [main/INFO]: Registry dei legni moddati registrata: shippy-ships:wood_registry
+[11:14:27] [main/INFO]: Registering Block Entities for shippy-ships
+[11:14:27] [main/INFO]: ShippyShips loading...
+[11:14:28] [main/INFO]: Initializing mods (entrypoint yumi:init)...
+[11:14:28] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[11:14:30] [main/INFO]: Loaded 1818 recipes
+[11:14:30] [main/INFO]: Loaded 1887 advancements
+[11:14:31] [main/INFO]: Applied 64 biome modifications to 63 of 66 new biomes in 11.35 ms
+[11:14:31] [Server thread/INFO]: [STDOUT]: Encoded SpellRegistry size (with package overhead): ??? bytes (in 2 string chunks with the size of 10000)
+[11:14:31] [Server thread/INFO]: Starting minecraft server version 26.2
+[11:14:31] [Server thread/INFO]: Loading properties
+[11:14:31] [Server thread/INFO]: Default game type: SURVIVAL
+[11:14:31] [Server thread/INFO]: Generating keypair
+[11:14:31] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:14:31] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11:14:31] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[11:14:31] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[11:14:31] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[11:14:31] [Server thread/INFO]: Preparing level "world"
+[11:14:31] [Server thread/INFO]: Loading 0 persistent chunks...
+[11:14:31] [Server thread/INFO]: Preparing spawn area: 100%
+[11:14:31] [Server thread/INFO]: Time elapsed: 54 ms
+[11:14:31] [Server thread/INFO]: Done (0.374s)! For help, type "help"
+[11:14:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:14:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:14:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:14:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:14:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:14:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:14:31] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:14:31] [Server thread/INFO]: [Shippy] No modded wood found in the data registry shippy-ships:wood_registry (Check the Json path in : data/namespace/shippy-ships/wood_registry/)
+[11:15:31] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[11:18:11] [Server thread/INFO]: Debora[/10.43.247.26:62732] logged in with entity id 59 at (-3230.014543569655, 80.0, 2135.699999988079)
+[11:18:11] [Server thread/INFO]: Debora joined the game
+[13:21:18] [Server thread/INFO]: Debora lost connection: Disconnected
+[13:21:18] [Server thread/INFO]: Debora left the game
+[13:22:18] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[13:53:36] [Server thread/INFO]: Stopping the server
+[13:53:36] [Server thread/INFO]: Stopping server
+[13:53:36] [Server thread/INFO]: Saving players
+[13:53:36] [Server thread/INFO]: Saving worlds
+[13:53:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[13:53:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[13:53:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[13:53:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[13:53:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:53:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:53:36] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
